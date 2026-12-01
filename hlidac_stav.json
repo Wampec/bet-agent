@@ -1,19 +1,6 @@
 {
- "den": "2026-11-30",
- "kandidati": {
-  "401885386": {
-   "league": "por.1",
-   "kickoff": "2026-11-30T20:15Z",
-   "home": "Benfica",
-   "away": "FC Famalicao",
-   "home_id": "1929",
-   "away_id": "12698",
-   "fav": "home",
-   "pre": 1.17,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  }
- },
+ "den": "2026-12-01",
+ "kandidati": {},
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
