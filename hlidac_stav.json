@@ -10,7 +10,7 @@
    "away_id": "366",
    "fav": "home",
    "pre": 1.29,
-   "stav": "ceka",
+   "stav": "nic",
    "pokusy_kurz": 0
   },
   "401882698": {
@@ -22,7 +22,7 @@
    "away_id": "86",
    "fav": "away",
    "pre": 1.4,
-   "stav": "ceka",
+   "stav": "nic",
    "pokusy_kurz": 0
   },
   "401878326": {
@@ -34,7 +34,7 @@
    "away_id": "256",
    "fav": "away",
    "pre": 1.32,
-   "stav": "ceka",
+   "stav": "zaznamenano",
    "pokusy_kurz": 0
   },
   "401878322": {
@@ -46,12 +46,18 @@
    "away_id": "264",
    "fav": "home",
    "pre": 1.22,
-   "stav": "ceka",
+   "stav": "nic",
    "pokusy_kurz": 0
   }
  },
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
- "k_dohrani": {}
+ "k_dohrani": {
+  "401878326": {
+   "fav": "away",
+   "league": "sco.1",
+   "kickoff": "2026-12-02T19:45Z"
+  }
+ }
 }
