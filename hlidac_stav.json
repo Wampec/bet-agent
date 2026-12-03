@@ -1,63 +1,8 @@
 {
- "den": "2026-12-02",
- "kandidati": {
-  "401879219": {
-   "league": "eng.1",
-   "kickoff": "2026-12-02T19:30Z",
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "home_id": "364",
-   "away_id": "366",
-   "fav": "home",
-   "pre": 1.29,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  },
-  "401882698": {
-   "league": "esp.1",
-   "kickoff": "2026-12-02T18:00Z",
-   "home": "Real Sociedad",
-   "away": "Real Madrid",
-   "home_id": "89",
-   "away_id": "86",
-   "fav": "away",
-   "pre": 1.4,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  },
-  "401878326": {
-   "league": "sco.1",
-   "kickoff": "2026-12-02T19:45Z",
-   "home": "Dundee",
-   "away": "Celtic",
-   "home_id": "261",
-   "away_id": "256",
-   "fav": "away",
-   "pre": 1.32,
-   "stav": "zaznamenano",
-   "pokusy_kurz": 0
-  },
-  "401878322": {
-   "league": "sco.1",
-   "kickoff": "2026-12-02T19:45Z",
-   "home": "Rangers",
-   "away": "Dundee United",
-   "home_id": "257",
-   "away_id": "264",
-   "fav": "home",
-   "pre": 1.22,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  }
- },
+ "den": "2026-12-03",
+ "kandidati": {},
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
- "k_dohrani": {
-  "401878326": {
-   "fav": "away",
-   "league": "sco.1",
-   "kickoff": "2026-12-02T19:45Z"
-  }
- }
+ "k_dohrani": {}
 }
