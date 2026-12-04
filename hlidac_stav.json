@@ -1,6 +1,31 @@
 {
- "den": "2026-12-03",
- "kandidati": {},
+ "den": "2026-12-04",
+ "kandidati": {
+  "401884718": {
+   "league": "ger.1",
+   "kickoff": "2026-12-04T19:30Z",
+   "home": "Bayern Munich",
+   "away": "SC Paderborn 07",
+   "home_id": "132",
+   "away_id": "3307",
+   "fav": "home",
+   "pre": 1.13,
+   "stav": "ceka",
+   "pokusy_kurz": 0
+  },
+  "401885376": {
+   "league": "por.1",
+   "kickoff": "2026-12-04T20:15Z",
+   "home": "Sporting CP",
+   "away": "Maritimo",
+   "home_id": "2250",
+   "away_id": "552",
+   "fav": "home",
+   "pre": 1.13,
+   "stav": "ceka",
+   "pokusy_kurz": 0
+  }
+ },
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
