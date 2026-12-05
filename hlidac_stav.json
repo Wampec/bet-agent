@@ -10,7 +10,7 @@
    "away_id": "306",
    "fav": "home",
    "pre": 1.37,
-   "stav": "ceka",
+   "stav": "nic",
    "pokusy_kurz": 0
   },
   "401882783": {
@@ -34,7 +34,7 @@
    "away_id": "268",
    "fav": "home",
    "pre": 1.29,
-   "stav": "ceka",
+   "stav": "zaznamenano",
    "pokusy_kurz": 0
   },
   "401874788": {
@@ -82,7 +82,7 @@
    "away_id": "142",
    "fav": "away",
    "pre": 1.21,
-   "stav": "ceka",
+   "stav": "nic",
    "pokusy_kurz": 0
   },
   "401885379": {
@@ -94,7 +94,7 @@
    "away_id": "1929",
    "fav": "away",
    "pre": 1.14,
-   "stav": "ceka",
+   "stav": "nic",
    "pokusy_kurz": 0
   },
   "401878319": {
@@ -106,7 +106,7 @@
    "away_id": "267",
    "fav": "home",
    "pre": 1.2,
-   "stav": "ceka",
+   "stav": "nic",
    "pokusy_kurz": 0
   },
   "401843506": {
@@ -118,7 +118,7 @@
    "away_id": "2980",
    "fav": "away",
    "pre": 1.21,
-   "stav": "ceka",
+   "stav": "nic",
    "pokusy_kurz": 0
   },
   "401880119": {
@@ -130,7 +130,7 @@
    "away_id": "374",
    "fav": "home",
    "pre": 1.21,
-   "stav": "ceka",
+   "stav": "zaznamenano",
    "pokusy_kurz": 0
   }
  },
