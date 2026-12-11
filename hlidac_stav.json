@@ -1,67 +1,6 @@
 {
- "den": "2026-12-10",
- "kandidati": {
-  "401915499": {
-   "league": "uefa.europa",
-   "kickoff": "2026-12-10T17:45Z",
-   "home": "Hapoel Be'er",
-   "away": "Juventus",
-   "home_id": "13083",
-   "away_id": "111",
-   "fav": "away",
-   "pre": 1.26,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  },
-  "401915488": {
-   "league": "uefa.europa",
-   "kickoff": "2026-12-10T20:00Z",
-   "home": "AFC Bournemouth",
-   "away": "Viktoria Plzen",
-   "home_id": "349",
-   "away_id": "11706",
-   "fav": "home",
-   "pre": 1.26,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  },
-  "401915491": {
-   "league": "uefa.europa",
-   "kickoff": "2026-12-10T20:00Z",
-   "home": "Benfica",
-   "away": "OFI Crete",
-   "home_id": "1929",
-   "away_id": "1010",
-   "fav": "home",
-   "pre": 1.13,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  },
-  "401915490": {
-   "league": "uefa.europa",
-   "kickoff": "2026-12-10T20:00Z",
-   "home": "Real Sociedad",
-   "away": "Torreense",
-   "home_id": "89",
-   "away_id": "21615",
-   "fav": "home",
-   "pre": 1.13,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  },
-  "401915736": {
-   "league": "uefa.europa.conf",
-   "kickoff": "2026-12-10T17:45Z",
-   "home": "Getafe",
-   "away": "Inter D'Escaldes",
-   "home_id": "2922",
-   "away_id": "20703",
-   "fav": "home",
-   "pre": 1.2,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  }
- },
+ "den": "2026-12-11",
+ "kandidati": {},
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
