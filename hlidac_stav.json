@@ -1,6 +1,43 @@
 {
- "den": "2026-12-11",
- "kandidati": {},
+ "den": "2026-12-12",
+ "kandidati": {
+  "401882770": {
+   "league": "esp.1",
+   "kickoff": "2026-12-12T17:30Z",
+   "home": "Málaga",
+   "away": "Barcelona",
+   "home_id": "99",
+   "away_id": "83",
+   "fav": "away",
+   "pre": 1.17,
+   "stav": "ceka",
+   "pokusy_kurz": 0
+  },
+  "401888227": {
+   "league": "tur.1",
+   "kickoff": "2026-12-12T16:00Z",
+   "home": "Eyupspor",
+   "away": "Galatasaray",
+   "home_id": "20729",
+   "away_id": "432",
+   "fav": "away",
+   "pre": 1.12,
+   "stav": "ceka",
+   "pokusy_kurz": 0
+  },
+  "401881729": {
+   "league": "aut.1",
+   "kickoff": "2026-12-12T18:30Z",
+   "home": "Rapid Vienna",
+   "away": "SV Josko Ried",
+   "home_id": "519",
+   "away_id": "3759",
+   "fav": "home",
+   "pre": 1.29,
+   "stav": "ceka",
+   "pokusy_kurz": 0
+  }
+ },
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
