@@ -1,19 +1,6 @@
 {
- "den": "2026-12-14",
- "kandidati": {
-  "401874783": {
-   "league": "ita.1",
-   "kickoff": "2026-12-14T19:45Z",
-   "home": "Juventus",
-   "away": "Monza",
-   "home_id": "111",
-   "away_id": "4007",
-   "fav": "home",
-   "pre": 1.35,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  }
- },
+ "den": "2026-12-15",
+ "kandidati": {},
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
