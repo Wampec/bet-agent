@@ -10,12 +10,18 @@
    "away_id": "1929",
    "fav": "away",
    "pre": 1.11,
-   "stav": "ceka",
+   "stav": "zaznamenano",
    "pokusy_kurz": 0
   }
  },
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
- "k_dohrani": {}
+ "k_dohrani": {
+  "401885360": {
+   "fav": "away",
+   "league": "por.1",
+   "kickoff": "2026-12-21T18:45Z"
+  }
+ }
 }
