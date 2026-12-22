@@ -1,27 +1,33 @@
 {
- "den": "2026-12-21",
+ "den": "2026-12-22",
  "kandidati": {
-  "401885360": {
+  "401885363": {
    "league": "por.1",
-   "kickoff": "2026-12-21T18:45Z",
-   "home": "Rio Ave",
-   "away": "Benfica",
-   "home_id": "3822",
-   "away_id": "1929",
-   "fav": "away",
-   "pre": 1.11,
-   "stav": "zaznamenano",
+   "kickoff": "2026-12-22T18:45Z",
+   "home": "Braga",
+   "away": "Académico de Viseu",
+   "home_id": "2994",
+   "away_id": "21607",
+   "fav": "home",
+   "pre": 1.4,
+   "stav": "ceka",
+   "pokusy_kurz": 0
+  },
+  "401885358": {
+   "league": "por.1",
+   "kickoff": "2026-12-22T20:45Z",
+   "home": "Sporting CP",
+   "away": "Estoril",
+   "home_id": "2250",
+   "away_id": "12216",
+   "fav": "home",
+   "pre": 1.18,
+   "stav": "ceka",
    "pokusy_kurz": 0
   }
  },
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
- "k_dohrani": {
-  "401885360": {
-   "fav": "away",
-   "league": "por.1",
-   "kickoff": "2026-12-21T18:45Z"
-  }
- }
+ "k_dohrani": {}
 }
