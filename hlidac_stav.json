@@ -1,31 +1,6 @@
 {
- "den": "2026-12-22",
- "kandidati": {
-  "401885363": {
-   "league": "por.1",
-   "kickoff": "2026-12-22T18:45Z",
-   "home": "Braga",
-   "away": "Académico de Viseu",
-   "home_id": "2994",
-   "away_id": "21607",
-   "fav": "home",
-   "pre": 1.4,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  },
-  "401885358": {
-   "league": "por.1",
-   "kickoff": "2026-12-22T20:45Z",
-   "home": "Sporting CP",
-   "away": "Estoril",
-   "home_id": "2250",
-   "away_id": "12216",
-   "fav": "home",
-   "pre": 1.18,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  }
- },
+ "den": "2026-12-23",
+ "kandidati": {},
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
