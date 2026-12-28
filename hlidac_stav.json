@@ -1,28 +1,16 @@
 {
- "den": "2026-12-27",
+ "den": "2026-12-28",
  "kandidati": {
-  "401878735": {
-   "league": "eng.1",
-   "kickoff": "2026-12-27T19:00Z",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "home_id": "384",
-   "away_id": "359",
-   "fav": "away",
-   "pre": 1.39,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  },
-  "401878905": {
-   "league": "bel.1",
-   "kickoff": "2026-12-27T15:00Z",
-   "home": "Racing Genk",
-   "away": "Lommel SK",
-   "home_id": "938",
-   "away_id": "22269",
+  "401885352": {
+   "league": "por.1",
+   "kickoff": "2026-12-28T20:45Z",
+   "home": "FC Porto",
+   "away": "C.D. Nacional",
+   "home_id": "437",
+   "away_id": "3472",
    "fav": "home",
-   "pre": 1.37,
-   "stav": "nic",
+   "pre": 1.1,
+   "stav": "ceka",
    "pokusy_kurz": 0
   }
  },
