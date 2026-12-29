@@ -1,16 +1,16 @@
 {
- "den": "2026-12-28",
+ "den": "2026-12-29",
  "kandidati": {
-  "401885352": {
-   "league": "por.1",
-   "kickoff": "2026-12-28T20:45Z",
-   "home": "FC Porto",
-   "away": "C.D. Nacional",
-   "home_id": "437",
-   "away_id": "3472",
+  "401879673": {
+   "league": "eng.2",
+   "kickoff": "2026-12-29T19:45Z",
+   "home": "Middlesbrough",
+   "away": "Bolton Wanderers",
+   "home_id": "369",
+   "away_id": "358",
    "fav": "home",
-   "pre": 1.1,
-   "stav": "nic",
+   "pre": 1.39,
+   "stav": "ceka",
    "pokusy_kurz": 0
   }
  },
