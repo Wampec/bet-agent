@@ -1,16 +1,16 @@
 {
- "den": "2026-12-29",
+ "den": "2026-12-30",
  "kandidati": {
-  "401879673": {
-   "league": "eng.2",
-   "kickoff": "2026-12-29T19:45Z",
-   "home": "Middlesbrough",
-   "away": "Bolton Wanderers",
-   "home_id": "369",
-   "away_id": "358",
+  "401878292": {
+   "league": "sco.1",
+   "kickoff": "2026-12-30T19:45Z",
+   "home": "Rangers",
+   "away": "Dundee",
+   "home_id": "257",
+   "away_id": "261",
    "fav": "home",
-   "pre": 1.39,
-   "stav": "nic",
+   "pre": 1.13,
+   "stav": "ceka",
    "pokusy_kurz": 0
   }
  },
