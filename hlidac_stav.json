@@ -1,19 +1,6 @@
 {
- "den": "2026-12-30",
- "kandidati": {
-  "401878292": {
-   "league": "sco.1",
-   "kickoff": "2026-12-30T19:45Z",
-   "home": "Rangers",
-   "away": "Dundee",
-   "home_id": "257",
-   "away_id": "261",
-   "fav": "home",
-   "pre": 1.13,
-   "stav": "nic",
-   "pokusy_kurz": 0
-  }
- },
+ "den": "2026-12-31",
+ "kandidati": {},
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
