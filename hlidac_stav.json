@@ -1,6 +1,19 @@
 {
- "den": "2026-12-31",
- "kandidati": {},
+ "den": "2027-01-01",
+ "kandidati": {
+  "401879661": {
+   "league": "eng.2",
+   "kickoff": "2027-01-01T15:00Z",
+   "home": "Middlesbrough",
+   "away": "Preston North End",
+   "home_id": "369",
+   "away_id": "394",
+   "fav": "home",
+   "pre": 1.32,
+   "stav": "ceka",
+   "pokusy_kurz": 0
+  }
+ },
  "odds_den": "2026-11-26",
  "odds_pocet": 3,
  "odds_zbyva": "494",
